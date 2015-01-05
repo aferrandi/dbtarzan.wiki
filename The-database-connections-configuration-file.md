@@ -6,9 +6,9 @@ The structure of the file is a JSON vector of the following type of structure:
 
 > {  
 >  "jar": "...",  
->  "name": "<name of the database, as displayed in the dbtarzan database list>",   
->  "url": "_JDBC url to the database_", 
->  "driver": "_java class package+name to of the JDBC driver_", 
->  "user": "_user id to connect to the database_", 
->  password": "_password to connect to the database_" 
->}
+>  "name": "<name of the database, as displayed in the dbtarzan database list>",    
+>  "url": "_JDBC url to the database_",  
+>  "driver": "_java class package+name to of the JDBC driver_",  
+>  "user": "_user id to connect to the database_",  
+>  password": "_password to connect to the database_"  
+>}  
