@@ -10,5 +10,7 @@ The structure of the file is a JSON vector of the following type of structure:
 >  "url": "[JDBC url to the database]",  
 >  "driver": "[java class package+name to of the JDBC driver]",  
 >  "user": "[user id to connect to the database]",  
->  password": "[password to connect to the database]"  
+>  "password": "[password to connect to the database]"  
+>  "schema": "[the schema containing the data in the database (optional/used for example in Oracle)"
 >}  
+
