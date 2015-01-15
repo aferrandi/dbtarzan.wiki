@@ -1,4 +1,4 @@
-Open a database from the list (read from the configuration), double-clicking on it:
+Open a database from the list (read from the [Configuration](../The-database-connections-configuration-file)), double-clicking on it:
 
 ![Databases](/aferrandi/dbtarzan/blob/master/doc/databases.jpeg)
 
