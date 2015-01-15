@@ -1,4 +1,5 @@
-Open a database from the list (read from the [Configuration](../The-database-connections-configuration-file)), double-clicking on it:
+Open a database from the list (read from the [Configuration](../The-database-connections-configuration-file)), double-clicking on it.
+Here we have the Derby demo database, ToursDB.
 
 ![Databases](/aferrandi/dbtarzan/blob/master/doc/databases.jpeg)
 
