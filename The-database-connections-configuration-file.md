@@ -12,5 +12,6 @@ The structure of the file is a JSON vector of the following type of structure:
 >  "user": "[user id to connect to the database]",  
 >  "password": "[password to connect to the database]"  
 >  "schema": "[the schema containing the data in the database (optional/used for example in Oracle)]"  
+<  "instances": [the number of connections/thread for this database. Can be useful to have 2 connections to the same database if the access to the database is slow, to query tables faster (the query to load the rows and the one to load the foreign keys can go in parallel)] 
 >}  
 
