@@ -5,4 +5,4 @@
 3. The **table rows** in a table tab. 
 4. The **foreign keys** in a table tab. Selecting some table rows and double-clicking in a foreign key, a new table tab is added with the rows in the related table connected to the selected rows.
 5. The **where clause** in a table tab. Writing an SQL where clause a new table tab is added with the result of filtering the original table with the clause.
-6. The errors that are displayed when something goes wrong: wrong where clause, problems connecting to a database. 
+6. The **errors** that are displayed when something goes wrong: wrong where clause, problems connecting to a database. 
