@@ -1,13 +1,5 @@
-Create the **dbtarzan.jar** file.
-Add the following libraries in the same directory (where XXX is the version number against which dbtarzan.jar was compiled):
+1) Unzip dbTarzan.zip in a directory.3)
+2) Write a connections.config file for your database and put it in the same directory.
+3) Run the startDbTarzan script for your operating system
 
-**akka-actor_XXX.jar**  
-**scalafx_XXX.jar**  
-**config-XXX.jar**  
-**scala-library_XXX.jar**  
-**scala-reflect_XXX.jar**  
-**derby-XXX.jar**  
-**spray-json_XXX.jar**  
-
-run the following:  
-**java -cp * dbtarzan.gui.Main**
+dbTarzan runs on Java 8.
