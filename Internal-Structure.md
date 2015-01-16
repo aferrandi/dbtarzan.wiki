@@ -1,0 +1,1 @@
+![Internal](https://github.com/aferrandi/dbtarzan/raw/master/doc/internal.jpeg)
