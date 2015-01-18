@@ -15,3 +15,4 @@ The structure of the file is a JSON vector of the following type of structure:
 >  "instances": [the number of connections/thread for this database. Can be useful to have 2 connections to the same database if the access to the database is slow, to query tables faster (the query to load the rows and the one to load the foreign keys can go in parallel)] 
 >}  
 
+The schema is absolutely needed for Oracle, otherwise DbTarzan will show all tables of all schemas, including the system tables. The schema (user) must be written with uppercase letters.
