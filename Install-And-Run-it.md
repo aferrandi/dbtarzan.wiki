@@ -8,4 +8,4 @@
 
 dbTarzan runs on [Java 8](http://java.com/en/download/).
 
-[Tested databases and operating systems:](Tested-databases-and-operating-systems)
+It works in these [environments](Tested-databases-and-operating-systems).
