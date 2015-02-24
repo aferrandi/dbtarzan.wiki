@@ -2,7 +2,7 @@ Welcome to DbTarzan.
 
 ![DBTarzan](https://github.com/aferrandi/dbtarzan/raw/master/doc/window.jpeg)
 
-Traverse the tables of a database using their foreign keys.
+Traverse the tables of a database using their **foreign keys**.
 
 To use DbTarzan you need a [configuration](The-database-connections-configuration-file) file describing the databases that you want to explore.
 
