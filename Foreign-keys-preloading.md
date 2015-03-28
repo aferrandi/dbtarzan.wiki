@@ -16,7 +16,7 @@ When you click on the menu:
 * When this process is terminated the error list shows ""File _fileName_ written"
 
 This process loads the foreign keys table by table and there is no way to make it faster, therefore it can take a long time (generally tens of minutes) to be finished.
-I suggest you get a long breakfast or lunch in the meantime.
+I suggest you take a long breakfast or lunch in the meantime.
 
 From that moment, opening the database automatically loads the foreign keys from the file.
 You can see it because the error list shows the message "Loading foreign keys from the database file _fileName_".
