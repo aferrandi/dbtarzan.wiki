@@ -16,11 +16,9 @@ When you click on the menu:
 * When this process is terminated the error list shows ""File _fileName_ written"
 
 This process loads the foreign keys table by table and there is no way to make it faster, therefore it can take a long time (generally tens of minutes) to be finished.
-I suggest you take a long breakfast or lunch in the meantime.
+I suggest you to take a long breakfast or lunch in the meantime.
 
-From that moment, opening the database automatically loads the foreign keys from the file.
+From the moment the file is available, opening the database automatically loads the foreign keys structure from the file, and dbtarzan uses it instead of reading it from the database.
 You can see it because the error list shows the message "Loading foreign keys from the database file _fileName_".
 
 If the database structure changes the file needs to be rewritten.
-
-This file is then used instead of reading the foreign keys from the database when dbtarzan opens the database.
