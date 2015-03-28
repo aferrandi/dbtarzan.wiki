@@ -11,12 +11,15 @@ The file, saved  in the current directory, has as name the name of the database 
 For example for the database toursdb the name of the file will be toursdb.fgk.
 
 When you click on the menu:
-* In the error list (should be called log list, should'nt it?) shows "Writing file <fileName>"
+* In the error list (should be called log list, should'nt it?) shows "Writing file _fileName_"
 * The foreign keys queried from the database get written in the file.
-* When this process is terminated the error list shows ""File <fileName> written"
+* When this process is terminated the error list shows ""File _fileName_ written"
+
+This process loads the foreign keys table by table and there is no way to make it faster, therefore it can take a long time (generally tens of minutes) to be finished.
+I suggest you get a long breakfast or lunch in the meantime.
 
 From that moment, opening the database automatically loads the foreign keys from the file.
-You can see it because the error list shows the message "Loading foreign keys from the database file <fileName>".
+You can see it because the error list shows the message "Loading foreign keys from the database file _fileName_".
 
 If the database structure changes the file needs to be rewritten.
 
