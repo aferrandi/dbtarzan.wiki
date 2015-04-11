@@ -11,12 +11,12 @@ The file, saved  in the current directory, has as name the name of the database 
 For example for the database toursdb the name of the file will be toursdb.fgk.
 
 When you click on the menu:
-* In the error list (should be called log list, should'nt it?) shows "Writing file _fileName_"
+* The log list shows "Writing file _fileName_"
 * The foreign keys queried from the database get written in the file.
-* When this process is terminated the error list shows ""File _fileName_ written"
+* When this process is terminated the log list shows ""File _fileName_ written"
 
 This process loads the foreign keys table by table and there is no way to make it faster, therefore it can take a long time (generally tens of minutes) to be finished.
-I suggest you to take a long breakfast or lunch in the meantime.
+I suggest you to do something else in the meantime.
 
 From the moment the file is available, opening the database automatically loads the foreign keys structure from the file, and dbtarzan uses it instead of reading it from the database.
 You can see it because the error list shows the message "Loading foreign keys from the database file _fileName_".
