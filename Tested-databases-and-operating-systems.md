@@ -3,8 +3,9 @@ This is a list of the databases for which DbTarzan has been tested and it is rep
 * Oracle
 * SQL Server
 * Derby
+* MySQL
 
-This a list of the operating systems on whcih DbTarzan has been tested:
+This a list of the operating systems on which DbTarzan has been tested:
 
 * Windows
 * Ubuntu
