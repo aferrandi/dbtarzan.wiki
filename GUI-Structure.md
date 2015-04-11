@@ -7,4 +7,4 @@
 5. The **where clause** in a table tab. Writing an SQL where clause a new table tab is added with the result of filtering the original table with the clause.
 6. The **errors** that are displayed when something goes wrong: wrong where clause, problems connecting to a database. 
 
-Under the table tab there is a progress bar. It progresses when table rows have been loaded and when foreign keys have been loaded.
+Under the table tab there is a **progress bar**. It progresses when table rows have been loaded and when foreign keys have been loaded.
