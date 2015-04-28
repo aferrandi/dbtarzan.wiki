@@ -11,3 +11,5 @@ This a list of the operating systems on which DbTarzan has been tested:
 
 * Windows
 * Ubuntu
+
+(I would be very grateful to someone testing it on a Mac).
