@@ -1,7 +1,2 @@
-## Windows
-
-If connecting to a database does not work you can see potential errors changing the content of the **startDbTarzan.bat** file to:
-
-`
-java -cp * dbtarzan.gui.Main
+If connecting to a database does not work you can see potential errors running the executable file from the command line, directly in Windows, with "java -jar dbtarzan_XXX-one-jar.jar" in the other OSes.
 `
