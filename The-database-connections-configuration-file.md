@@ -17,3 +17,11 @@ The structure of the file is a JSON vector of the following type of structure:
 > }  
 
 The schema is absolutely needed for Oracle, otherwise DbTarzan will show all tables of all schemas, including the system tables. The schema (user) must be written with uppercase letters.
+
+From version 0.97 the file can be created or edited directly inside DbTarzan, clicking on the <b>Edit Connections</b> context menu of the databases list:
+
+![Edit Connections](https://github.com/aferrandi/dbtarzan/blob/master/doc/buildForeignKeysFile.jpeg)
+
+and then using the <b>connections editor</b>:
+
+![Connections Editor](https://github.com/aferrandi/dbtarzan/blob/master/doc/editConnections.jpeg)
