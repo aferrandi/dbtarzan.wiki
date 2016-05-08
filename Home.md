@@ -13,7 +13,7 @@ If things are too slow try to [preload the foreign keys](Foreign-keys-preloading
 
 DBTarzan is pre-release software but it can't harm your database (it never writes) and has been used with production databases.
 
-This [video](https://youtu.be/-hR9ZLf3bNY)  showing an example of database exploration.
+This [video](https://youtu.be/-hR9ZLf3bNY) shows an example of database exploration.
 
 
 DBTarzan has been proved to work on these [databases and operating systems](https://github.com/aferrandi/dbtarzan/wiki/Tested-databases-and-operating-systems).
