@@ -3,5 +3,5 @@ Typically problems arise when connecting to a database for the first time.
 
 If this is not enough you can see additional errors and logs running the executable file from the command line, if it is possible, or running the one-jar version with "java -jar dbtarzan_XXX-one-jar.jar".
 
-If you have any trouble, please report it as an issue.
+If you have any non-trivial problem, please report it as an [issue](https://github.com/aferrandi/dbtarzan/issues).
 `
