@@ -1,4 +1,4 @@
-Dbtarzan reports many errors on the log view on the bottom of the window. Double-clicking on the error row opens a dialog box that shows the complete stacktrace of the exception; from there it is possible to copy the error text, so that it can be further examined or reported.
+Dbtarzan reports many errors on the [log view](GUI-Structure) on the bottom of the window. Double-clicking on the error row opens a dialog box that shows the complete stacktrace of the exception; from there it is possible to copy the error text, so that it can be further examined or reported.
 Typically problems arise when connecting to a database for the first time. 
 
 
