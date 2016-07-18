@@ -5,6 +5,7 @@ This is a list of the databases for which DbTarzan has been tested and it is rep
 * Derby
 * SQLite
 * MySQL
+* PostgreSQL
 
 Check the [sample configuration file](https://github.com/aferrandi/dbtarzan/blob/master/connections.config) to connect to them.
 
