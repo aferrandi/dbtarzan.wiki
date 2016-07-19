@@ -1,5 +1,6 @@
 Open a database from the list (read from the [Configuration](./The-database-connections-configuration-file)), double-clicking on it.
-Here we have the Derby demo database, ToursDB.
+If the database list is empty, add a database with the Connections Editor.
+This example uses the Derby demo database, ToursDB.
 
 ![Databases](/aferrandi/dbtarzan/blob/master/doc/databases.jpeg)
 
