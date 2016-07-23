@@ -22,6 +22,6 @@ From version 0.97 the file can be created or edited directly inside DbTarzan, cl
 
 ![Edit Connections](https://github.com/aferrandi/dbtarzan/blob/master/doc/buildForeignKeysFile.jpeg)
 
-and then using the <b>connections editor</b>:
+and then using the [connections editor](Connections-editor):
 
-![Connections Editor](https://github.com/aferrandi/dbtarzan/blob/master/doc/editConnections.jpeg)
+
