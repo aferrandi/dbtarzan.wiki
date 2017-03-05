@@ -5,6 +5,8 @@ If this is not enough you can see additional errors and logs running the executa
 
 If you have any non-trivial problem, please report it as an [issue](https://github.com/aferrandi/dbtarzan/issues).
 
+If opening tabs is very slow it can be that reading the foreign keys is too slow. [Preloading the foreign keys](https://github.com/aferrandi/dbtarzan/wiki/Foreign-keys-preloading) is the solution in this case.
+
 
 A special case is when the database closes automatically the connection after a certain period to free resources (e.g. Azure SQL Server). To reopen the connection, click with the right mouse button on the **Tables** label and click the **Reset database connection** context menu. The connection will be reopened.
 
