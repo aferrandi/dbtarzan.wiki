@@ -1,4 +1,4 @@
-
+DBTarzan can be used together with SQL script editors, by copying the query it generates.
 To copy the SQL query of a table tab to the clipboard, right click on the tab text and click on the menu "Copy SQL to clipboard":
 
 ![Copy SQL to clipboard](https://github.com/aferrandi/dbtarzan/blob/master/doc/copysql.png)
