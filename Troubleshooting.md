@@ -6,6 +6,6 @@ If this is not enough you can see additional errors and logs running the executa
 If you have any non-trivial problem, please report it as an [issue](https://github.com/aferrandi/dbtarzan/issues).
 
 
-A special case is when the database closes automatically the connection after a certain period. To reopen the connection, click with the right mouse button on the **Tables** label and click the **Reset database connection** context menu:
+A special case is when the database closes automatically the connection after a certain period to free resources (e.g. Azure SQL Server). To reopen the connection, click with the right mouse button on the **Tables** label and click the **Reset database connection** context menu. The connection will be reopened.
 
 ![Reset connection](https://github.com/aferrandi/dbtarzan/blob/master/doc/resetConnection.jpeg)
