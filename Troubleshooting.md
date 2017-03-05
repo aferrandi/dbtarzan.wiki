@@ -7,4 +7,5 @@ If you have any non-trivial problem, please report it as an [issue](https://gith
 
 
 A special case is when the database closes automatically the connection after a certain period. To reopen the connection, click with the right mouse button on the **Tables** label and click the **Reset database connection** context menu:
+
 ![Reset connection](https://github.com/aferrandi/dbtarzan/blob/master/doc/resetConnection.jpeg)
