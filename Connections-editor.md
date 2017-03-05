@@ -11,11 +11,12 @@ Once a connection is chosen on the list, the right side of the editor shows the 
 * **Url**, the JDBC url used to connect to the specific database
 * **Driver**, the driver class used to connect to the database, included in the jar file.
 * **User and password**, difining the login account to connect to the database.
-* * Schema. For databases that require the indication of a schema when connecting to them, like for example Oracle and SQL server.
+* **Schema**. For databases that require the indication of a schema when connecting to them, like for example Oracle and SQL server.
+* **Delimiters**- If the database contains tables or columns that have as name reserved words in the database (like GROUP or RULE), queries don't work unless these names are delimited with special characters. These characters vary between databases, but they are either double quotes or squared brackets. 
  
 
 
-To **update** the definition of a database connnection:
+To **update** the definition of a database connection:
 * choose it in the list
 * edit its definition on the left
 * click on the **Save** button. 
