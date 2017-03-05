@@ -8,18 +8,3 @@
 6. The **errors** that are displayed when something goes wrong, together with other log: wrong where clause, problems connecting to a database. 
 
 Under the table tab there is a **progress bar**. It progresses when table rows have been loaded and when foreign keys have been loaded.
-
-To copy the SQL query of a table tab to the clipboard, right click on the tab text and click on the menu "Copy SQL to clipboard":
-
-![Copy SQL to clipboard](https://github.com/aferrandi/dbtarzan/blob/master/doc/copysql.png)
-
-To copy a **log/error message** to the clipboard, right click on the log text and click on the menu "Copy message to clipboard":
-
-![Copy message to clipboard](https://github.com/aferrandi/dbtarzan/blob/master/doc/copymessage.png)
-
-To copy some rows of a **table**, select the rows, right click on them and click on the menu "Copy selection to clipboard".
-
-
-
-
-
