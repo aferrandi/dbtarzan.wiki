@@ -11,4 +11,4 @@ To connect to a database:
 * Use the [connection editor](Connections-editor) to describe how DBTarzan can connect to the database.
 * Connect to your database and start to [explore it](Usage)
 
-Read the [troubleshooting guide](troubleshooting) connecting to the database.
+In case of problems connecting to the database, read the [troubleshooting guide](troubleshooting).
