@@ -4,7 +4,7 @@ Welcome to DbTarzan.
 
 With DBTarzan you can browse the tables of a database using the relations in their **foreign keys**.
 
-[install and start](Install-And-Run-it) DbTarzan and [connect to a database](Usage). It's easy!
+[install and start](Install-And-Connect) DbTarzan and [connect to a database](Usage). It's easy!
 Please check the [GUI structure](GUI-Structure) to know how to use it.
 
 If things are too slow (databases with complex structures) try to [preload the foreign keys](Foreign-keys-preloading).
