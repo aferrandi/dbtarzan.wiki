@@ -1,5 +1,5 @@
 To install DBTarzan is very easy, since it is one executable file. 
-Download **dbTarzan_XXX.exe**  file for **Windows**, **dbTarzan_X.XX_all.deb** for debian based Linuxes or the dbtarzan-XXX-one-jar.jar file for the other OSes. Create a directory and move the downloaded file to it.
+Download **dbTarzan_XXX.exe**  file for Windows, **dbTarzan_X.XX_all.deb** for debian based Linuxes or the **dbtarzan-XXX-one-jar.jar** file for the other OSes. Create a directory and move the downloaded file to it.
 
 DBTarzan needs [Java 8](http://java.com/en/download/) to run. The Windows and Linux installers should install it if it is not already installed.
 It works in these [environments](Tested-databases-and-operating-systems).
