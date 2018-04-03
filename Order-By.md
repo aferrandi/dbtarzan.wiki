@@ -14,3 +14,7 @@ If instead you need to sort the table using multiple columns or in descending or
 
 The dialog contains a list of order by columns, in the order in which they get applied in the final order by clause.
 To add a new column, choose column/field name and direction (ASC for ascending, DESC for descending) and press the **Add** button. 
+
+To replace the values of a row in the list select the row, choose column/field name and direction and press the **Update** button. 
+
+To move a row up or down in the list, select the row and press **Move up** or **Move down**. 
