@@ -18,3 +18,5 @@ To add a new column, choose column/field name and direction (ASC for ascending, 
 To replace the values of a row in the list select the row, choose column/field name and direction and press the **Update** button. 
 
 To move a row up or down in the list, select the row and press **Move up** or **Move down**. 
+
+To remove a row from the list, select the row and press **Delete**.
