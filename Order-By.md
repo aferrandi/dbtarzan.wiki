@@ -20,3 +20,5 @@ To replace the values of a row in the list select the row, choose column/field n
 To move a row up or down in the list, select the row and press **Move up** or **Move down**. 
 
 To remove a row from the list, select the row and press **Delete**.
+
+To apply the order by columns to the current tab press the **Save** button. The **Cancel** button closes the dialog without generating a new tab.
