@@ -7,7 +7,8 @@ DBTarzan works in these [environments](Tested-databases-and-operating-systems).
 To connect to a database:
 
 * Run the executable file. A double-click is good enough.
-* Use the [connection editor](Connections-editor) to describe how DBTarzan can connect to the database. The editor allows, among the other things,  to select the [JDBC driver jar file](http://www.sql-workbench.net/manual/jdbc-setup.html#jdbc-drivers) to connect to the database.
+* Download the [JDBC driver](http://www.sql-workbench.net/manual/jdbc-setup.html#jdbc-drivers) for the database you want to connect to.
+* Use the [connection editor](Connections-editor) to describe how DBTarzan can connect to the database.Here you need to specify the standard JDBC configuration: location of the driver on the disk, url, userid, password.
 * Connect to your database and start to [explore it](Usage)
 
 In case of problems connecting to the database, read the [troubleshooting guide](troubleshooting).
