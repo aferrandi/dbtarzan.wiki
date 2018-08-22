@@ -21,4 +21,8 @@ To move a row up or down in the list, select the row and press **Move up** or **
 
 To remove a row from the list, select the row and press **Delete**.
 
-To apply the order by columns to the current tab press the **Save** button. The **Cancel** button closes the dialog without generating a new tab.
+To apply the order by columns to the current tab press the **Save** button. 
+The **Cancel** button closes the dialog without generating a new tab.
+
+If the Save button is not enabled, it means that no change has been made.
+If the fields selection is empty, a confirmation dialog is displayed when saving. 
